@@ -8,6 +8,7 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | --- | --- | --- |
 | TryHackMe | Dev Diaries | [Read Dev Diaries](tryhackme/dev-diaries.md) |
 | TryHackMe | Fool’s Mate | [Read Fool’s Mate](tryhackme/fools-mate.md) |
+| TryHackMe | Corridor | [Read Corridor](tryhackme/corridor.md) |
 
 ## What’s in a write-up
 
