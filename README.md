@@ -10,6 +10,11 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | TryHackMe | Fool’s Mate | [Read Fool’s Mate](tryhackme/fools-mate.md) |
 | TryHackMe | Corridor | [Read Corridor](tryhackme/corridor.md) |
 | TryHackMe | Oracle 9 | [Read Oracle 9](tryhackme/oracle-9.md) |
+| CyLab Security Academy | Old Sessions | [Read Old Sessions](cylab/old-sessions.md) |
+| CyLab Security Academy | Crack the Gate 1 | [Read Crack the Gate 1](cylab/crack-the-gate-1.md) |
+| CyLab Security Academy | SSTI1 | [Read SSTI1](cylab/ssti1.md) |
+| CyLab Security Academy | head-dump | [Read head-dump](cylab/head-dump.md) |
+| CyLab Security Academy | Cookie Monster Secret Recipe | [Read Cookie Monster Secret Recipe](cylab/cookie-monster-secret-recipe.md) |
 
 ## What’s in a write-up
 
@@ -19,4 +24,4 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 
 ## How the repo is organized
 
-Each platform has its own folder, with one Markdown file per completed room or lab. Filenames follow the room slug, so Dev Diaries lives at `tryhackme/dev-diaries.md`. TryHackMe is the first platform in the journal. Hack The Box and PortSwigger will get folders when their first write-ups are ready.
+Each platform has its own folder, with one Markdown file per completed room or challenge. TryHackMe rooms live in `tryhackme/`, and CyLab Security Academy challenges live in `cylab/`. Entries based on research say so when no personal solve notes are available.
