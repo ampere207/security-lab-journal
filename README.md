@@ -15,6 +15,11 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | CyLab Security Academy | SSTI1 | [Read SSTI1](cylab/ssti1.md) |
 | CyLab Security Academy | head-dump | [Read head-dump](cylab/head-dump.md) |
 | CyLab Security Academy | Cookie Monster Secret Recipe | [Read Cookie Monster Secret Recipe](cylab/cookie-monster-secret-recipe.md) |
+| CyLab Security Academy | WebDecode | [Read WebDecode](cylab/webdecode.md) |
+| CyLab Security Academy | Unminify | [Read Unminify](cylab/unminify.md) |
+| CyLab Security Academy | IntroToBurp | [Read IntroToBurp](cylab/intro-to-burp.md) |
+| CyLab Security Academy | Local Authority | [Read Local Authority](cylab/local-authority.md) |
+| CyLab Security Academy | Inspect HTML | [Read Inspect HTML](cylab/inspect-html.md) |
 
 ## What’s in a write-up
 
