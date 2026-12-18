@@ -21,6 +21,7 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | CyLab Security Academy | Local Authority | [Read Local Authority](cylab/local-authority.md) |
 | CyLab Security Academy | Inspect HTML | [Read Inspect HTML](cylab/inspect-html.md) |
 | CyLab Security Academy | No FA | [Read No FA](cylab/no-fa.md) |
+| CyLab Security Academy | Hashgate | [Read Hashgate](cylab/hashgate.md) |
 
 ## What’s in a write-up
 
