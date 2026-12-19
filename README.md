@@ -10,6 +10,7 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | TryHackMe | Fool’s Mate | [Read Fool’s Mate](tryhackme/fools-mate.md) |
 | TryHackMe | Corridor | [Read Corridor](tryhackme/corridor.md) |
 | TryHackMe | Oracle 9 | [Read Oracle 9](tryhackme/oracle-9.md) |
+| TryHackMe | CyberHeroes | [Read CyberHeroes](tryhackme/cyberheroes.md) |
 | CyLab Security Academy | Old Sessions | [Read Old Sessions](cylab/old-sessions.md) |
 | CyLab Security Academy | Crack the Gate 1 | [Read Crack the Gate 1](cylab/crack-the-gate-1.md) |
 | CyLab Security Academy | SSTI1 | [Read SSTI1](cylab/ssti1.md) |
