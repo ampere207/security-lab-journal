@@ -26,6 +26,7 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | CyLab Security Academy | Credential Stuffing | [Read Credential Stuffing](cylab/credential-stuffing.md) |
 | CyLab Security Academy | Secret Box | [Read Secret Box](cylab/secret-box.md) |
 | CyLab Security Academy | SQL Map 1 | [Read SQL Map 1](cylab/sql-map-1.md) |
+| CyLab Security Academy | North-South | [Read North-South](cylab/north-south.md) |
 
 ## What’s in a write-up
 
