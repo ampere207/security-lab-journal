@@ -15,6 +15,7 @@ A hands-on cybersecurity learning journal. I use this repo to document the rooms
 | CyLab Security Academy | Crack the Gate 1 | [Read Crack the Gate 1](cylab/crack-the-gate-1.md) |
 | CyLab Security Academy | Crack the Gate 2 | [Read Crack the Gate 2](cylab/crack-the-gate-2.md) |
 | CyLab Security Academy | SSTI1 | [Read SSTI1](cylab/ssti1.md) |
+| CyLab Security Academy | SSTI2 | [Read SSTI2](cylab/ssti2.md) |
 | CyLab Security Academy | head-dump | [Read head-dump](cylab/head-dump.md) |
 | CyLab Security Academy | Cookie Monster Secret Recipe | [Read Cookie Monster Secret Recipe](cylab/cookie-monster-secret-recipe.md) |
 | CyLab Security Academy | WebDecode | [Read WebDecode](cylab/webdecode.md) |
